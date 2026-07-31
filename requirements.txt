@@ -1,0 +1,8 @@
+# DeepSeek Balance Widget 依赖
+
+# 核心运行 — 零额外依赖（Python 3.7+ 内置 tkinter + urllib）
+
+# 可选 — 系统托盘功能
+# 取消注释下面两行安装：
+# pystray>=0.19.0
+# Pillow>=9.0.0
